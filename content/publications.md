@@ -1,5 +1,5 @@
 +++
-date = '2026-08-26T09:37:21'
+date = '2026-12-03T15:53:48'
 draft = false
 title = 'My Publications'
 +++
@@ -9,6 +9,10 @@ title = 'My Publications'
     max-width: 100pc
 }
 </style>
+
+008 | _Timescales of Steady Solar Wind Conditions at Mercury_  
+R. M. Dewey, C. F. Bowers, C. M. Jackman, **D. M. Hollman**, B. Sánchez‐Cano, W. Sun, Y. J. Rivera, J. T. Coburn, L. Z. Hadid, S. Aizawa, J. Zhao, W. Exner, J. M. Raines, S. T. Lepri, S. Livi, J. A. Slavin  
+(2026), [https://doi.org/10.1029/2026JA035879](https://doi.org/10.1029/2026JA035879)
 
 007 | _Future trajectories of the BepiColombo MPO and Mio spacecraft: a quantitative tool for magnetospheric region prediction_  
 **D. M. Hollman**, C. M. Jackman, K. Domijan, C. F. Bowers, L. Z. Hadid, D. Heyner  
